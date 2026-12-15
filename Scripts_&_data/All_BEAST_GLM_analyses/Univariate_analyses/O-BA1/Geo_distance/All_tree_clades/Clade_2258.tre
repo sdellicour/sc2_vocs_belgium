@@ -1,0 +1,4 @@
+#NEXUS
+begin trees;
+	tree tree_1 = [&R] (Belgium_rega-32067_2022:0.005693385907,(Belgium_IPG-1276_2022:0.01709807642,Belgium_IPG-1230_2022:0.001098076423):0.01059530948);
+end;

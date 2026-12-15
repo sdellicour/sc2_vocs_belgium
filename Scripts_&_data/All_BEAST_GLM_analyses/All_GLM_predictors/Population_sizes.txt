@@ -1,0 +1,12 @@
+	population_size
+Antwerpen	1926522
+BrabantWallon	414130
+Brussels	1249597
+Hainaut	1360074
+Liege	1119038
+Limburg	900098
+Luxembourg	295146
+Namur	503895
+OostVlaanderen	1572002
+VlaamsBrabant	1196773
+WestVlaanderen	1226375
