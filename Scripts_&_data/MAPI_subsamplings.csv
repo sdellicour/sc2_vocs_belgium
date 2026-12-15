@@ -1,0 +1,10 @@
+,clades,tipNodes,nodePairs,lowerCells,upperCells,lowerArea,upperArea
+Alpha_full,256,4286,187718,249,33,4043.3,535.9
+Alpha_sub1,NA,NA,NA,218,27,3539.9,438.4
+Alpha_sub2,NA,NA,NA,232,19,3767.2,308.5
+Alpha_sub3,NA,NA,NA,253,14,4108.2,227.3
+Delta_full,330,3525,63519,93,52,1510.1,844.4
+Delta_sub1,NA,NA,NA,80,49,1299,795.7
+Delta_sub2,NA,NA,NA,146,24,2370.7,389.7
+Delta_sub3,NA,NA,NA,62,49,1006.8,795.7
+O-BA1_full,259,2419,58583,68,38,1104.2,617

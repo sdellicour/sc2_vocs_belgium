@@ -1,0 +1,4 @@
+VOC;Weighted diffusion coefficient (95% HPD);Transition rate among provinces (95% HPD);Stringency index over the VOC dominance period (2.5th-97.5th percentile range);Mobility index over the VOC dominance period (at the post code level);Mobility index over the VOC dominance period (at the province level)
+Alpha;24 km²/day [20, 29];0.31 [0.26, 0.35];60 [50.9, 75.9];826755 pers/km/day;240393 pers/km/day
+Delta;34 km²/day [28, 44];0.37 [0.33, 0.43];41.1 [31.9, 50.9];961795 pers/km/day;313769 pers/km/day
+O-BA1;55 km²/day [44, 84];0.39 [0.34, 0.45];26 [13.9, 36.7];821784 pers/km/day;271594 pers/km/day
