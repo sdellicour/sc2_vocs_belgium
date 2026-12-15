@@ -11,6 +11,12 @@ This repo gathers the input files and scripts related to our study entitled "**P
 
 **Figure 4. Comparison of the degree of spatial clustering for the three first main SARS-CoV-2 variants-of-concern (VOCs) in Belgium: Alpha (A), Delta (B), and Omicron BA.1 (C).** Specifically, we here report MAPI graphs based on the pairwise patristic distance estimated between each pair of samples. These graphs are obtained by linking each pair of samples by ellipses. Pairwise patristic distances attributed to ellipses are then averaged and assigned to hexagonal cells encompassing the study area, following the principle that the larger the ellipse, the smaller its contribution to cells below it. Hexagonal cells highlighted with a superimposed transpired grey colour and with a darker contour respectively correspond to areas with significantly lower and higher patristic distance than expected by chance. In these graphs, the level of patristic distance is indicated by a colour scale ranging from blue (lower patristic distance) to red (higher patristic distance).
 
+https://github.com/user-attachments/assets/8c5daac1-a0b9-4f9e-98fe-633ab5448042
+
+https://github.com/user-attachments/assets/83f8db72-7670-4611-a6c8-56f113e49bf0
+
+https://github.com/user-attachments/assets/9006718e-5f0c-4419-99b3-1f03a0a57156
+
 
 **Animation S1: continuous phylogeographic reconstruction of the dispersal history of viral lineages of the SARS-CoV-2 Alpha variant-of-concern in Belgium.**
 
