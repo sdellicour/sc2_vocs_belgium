@@ -13,15 +13,12 @@ This repo gathers the input files and scripts related to our study entitled "**P
 
 https://github.com/user-attachments/assets/8c5daac1-a0b9-4f9e-98fe-633ab5448042
 
-https://github.com/user-attachments/assets/83f8db72-7670-4611-a6c8-56f113e49bf0
-
-https://github.com/user-attachments/assets/9006718e-5f0c-4419-99b3-1f03a0a57156
-
-
 **Animation S1: continuous phylogeographic reconstruction of the dispersal history of viral lineages of the SARS-CoV-2 Alpha variant-of-concern in Belgium.**
 
+https://github.com/user-attachments/assets/83f8db72-7670-4611-a6c8-56f113e49bf0
 
 **Animation S2: continuous phylogeographic reconstruction of the dispersal history of viral lineages of the SARS-CoV-2 Delta variant-of-concern in Belgium.**
 
+https://github.com/user-attachments/assets/9006718e-5f0c-4419-99b3-1f03a0a57156
 
 **Animation S3: continuous phylogeographic reconstruction of the dispersal history of viral lineages of the SARS-CoV-2 Omicron (BA.1) variant-of-concern in Belgium.**
