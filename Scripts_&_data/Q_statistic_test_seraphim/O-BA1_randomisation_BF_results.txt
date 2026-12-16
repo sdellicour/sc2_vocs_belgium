@@ -1,0 +1,8 @@
+BFs_Q_LR1_randomisation_1	BFs_Q_LR2_randomisation_1
+null_raster	NA	NA
+friction_k10_R	Inf	Inf
+friction_k100_R	Inf	Inf
+friction_k1000_R	Inf	Inf
+friction_k10000_R	Inf	Inf
+friction_k100000_R	Inf	Inf
+friction_k1000000_R	Inf	Inf

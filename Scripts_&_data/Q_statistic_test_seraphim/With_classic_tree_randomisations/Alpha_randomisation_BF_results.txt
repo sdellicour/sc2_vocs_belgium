@@ -1,0 +1,5 @@
+BFs_Q_LR1_randomisation_1	BFs_Q_LR2_randomisation_1
+null_raster	NA	NA
+layer_R	49	Inf
+layer_R	49	99
+layer_R	15.6667	99

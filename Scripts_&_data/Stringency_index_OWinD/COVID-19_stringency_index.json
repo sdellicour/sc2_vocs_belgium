@@ -1,0 +1,62 @@
+{
+  "chart": {
+    "title": "COVID-19: Stringency Index",
+    "subtitle": "The stringency index is a composite measure based on nine response indicators including school closures, workplace closures, and travel bans, rescaled to a value from 0 to 100 (100 = strictest).",
+    "citation": "Blavatnik School of Government, University of Oxford (2023)",
+    "originalChartUrl": "https://ourworldindata.org/explorers/covid?Metric=Stringency+Index&Interval=Daily&Relative+to+population=false&country=~BEL",
+    "selection": [
+      "Belgium"
+    ]
+  },
+  "columns": {
+    "Stringency index (non-vaccinated)": {
+      "titleShort": "Non-vaccinated",
+      "titleLong": "Non-vaccinated",
+      "descriptionShort": "Aggregate index that gives an overall impression of government activity. Takes only 'containment and closure policies'-indicators into account. It constructs the index using 'non-vaccinated' (NV) policies if present, or otherwise using 'everyone' (E) policies.",
+      "descriptionKey": "Estimated as the weighted average for most jurisdictions (but for which we substitute the simple average for jurisdictions where it is not possible to calculate the weighted average.",
+      "unit": "",
+      "timespan": "",
+      "type": "Numeric",
+      "owidVariableId": 984254,
+      "shortName": "stringency_index_nonvax",
+      "lastUpdated": "2024-08-01",
+      "citationShort": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data",
+      "citationLong": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data. “Non-vaccinated” [dataset]. Blavatnik School of Government, University of Oxford, “Government Response Tracker (OxCGRT)” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/984254.metadata.json"
+    },
+    "Stringency index (vaccinated)": {
+      "titleShort": "Vaccinated",
+      "titleLong": "Vaccinated",
+      "descriptionShort": "Aggregate index that gives an overall impression of government activity. Takes only 'containment and closure policies'-indicators into account. It constructs the index using 'vaccinated' (V) policies if present, or otherwise using 'everyone' (E) policies.",
+      "descriptionKey": "Estimated as the weighted average for most jurisdictions (but for which we substitute the simple average for jurisdictions where it is not possible to calculate the weighted average.",
+      "unit": "",
+      "timespan": "",
+      "type": "Numeric",
+      "owidVariableId": 984255,
+      "shortName": "stringency_index_vax",
+      "lastUpdated": "2024-08-01",
+      "citationShort": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data",
+      "citationLong": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data. “Vaccinated” [dataset]. Blavatnik School of Government, University of Oxford, “Government Response Tracker (OxCGRT)” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/984255.metadata.json"
+    },
+    "Stringency index (weighted average)": {
+      "titleShort": "Weighted average of vaccinated and non-vaccinated",
+      "titleLong": "Weighted average of vaccinated and non-vaccinated",
+      "descriptionShort": "Aggregate index that gives an overall impression of government activity. Takes only 'containment and closure policies'-indicators into account. It takes an average of the \"_Nonvax\" and \"_Vax\" indices weighted by the proportion of the population that is vaccinated.",
+      "descriptionKey": "Estimated as the weighted average for most jurisdictions (but for which we substitute the simple average for jurisdictions where it is not possible to calculate the weighted average.",
+      "unit": "",
+      "timespan": "",
+      "type": "Numeric",
+      "owidVariableId": 984256,
+      "shortName": "stringency_index_weighted_average",
+      "lastUpdated": "2024-08-01",
+      "citationShort": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data",
+      "citationLong": "Blavatnik School of Government, University of Oxford (2023) – with minor processing by Our World in Data. “Weighted average of vaccinated and non-vaccinated” [dataset]. Blavatnik School of Government, University of Oxford, “Government Response Tracker (OxCGRT)” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/984256.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-11-15",
+  "activeFilters": {
+    "country": "~BEL"
+  }
+}
