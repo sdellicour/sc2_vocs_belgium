@@ -1,0 +1,8 @@
+
+Operator analysis
+Operator                                          Tuning   Count      Time     Time/Op  Pr(accept) Smoothed_Pr(accept)
+scale(location.clock.rate)                        0.887   113372     1785039  15.74    0.2329      0.26        
+scale(location.rates)                             0.78    571796     4134145  7.23     0.2341      0.22        
+bitFlip(location.indicators)                              266526     1739454  6.53     0.0         0.0         
+deltaExchange(location.root.frequencies)          2.075   38306      98153    2.56     0.233       0.26        
+
